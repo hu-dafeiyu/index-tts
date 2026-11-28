@@ -135,6 +135,12 @@ torchvision = [
 ]
 
 [[tool.uv.index]]
+name = "njust"
+# Nanjing University of Science and Technology (NJUST) PyPI mirror.
+url = "https://mirrors.njust.edu.cn/pypi/web/simple"
+default = true
+
+[[tool.uv.index]]
 name = "pytorch-cuda"
 # Use PyTorch built for NVIDIA Toolkit version 12.8.
 # Available versions: https://pytorch.org/get-started/locally/

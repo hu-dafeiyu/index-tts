@@ -378,7 +378,7 @@ def _resolve_runtime_options(args):
     config = _load_persisted_config()
     return argparse.Namespace(
         device=args.device if args.device is not None else config.get("default_device"),
-        fp16=args.fp16 if args.fp16 is not None else bool(config.get("use_fp16", False)),
+        fp16=args.fp16 if args.fp16 is not None else bool(config.get("use_fp16", True)),
         deepspeed=args.deepspeed if args.deepspeed is not None else bool(config.get("use_deepspeed", False)),
         cuda_kernel=args.cuda_kernel
         if args.cuda_kernel is not None

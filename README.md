@@ -97,6 +97,8 @@ If the download is slow, use a local mirror, e.g. one of these mirrors in China:
 uv sync --all-extras --default-index "https://mirrors.aliyun.com/pypi/simple"
 
 uv sync --all-extras --default-index "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
+
+uv sync --all-extras --default-index "https://mirrors.njust.edu.cn/pypi/web/simple"
 ```
 
 > [!TIP]
