@@ -98,7 +98,7 @@ uv sync --all-extras --default-index "https://mirrors.aliyun.com/pypi/simple"
 
 uv sync --all-extras --default-index "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
 
-uv sync --all-extras --default-index "https://mirrors.njust.edu.cn/pypi/web/simple"
+uv sync --all-extras --default-index "https://mirrors.sustech.edu.cn/pypi/simple"
 ```
 
 > [!TIP]

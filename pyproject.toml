@@ -135,9 +135,9 @@ torchvision = [
 ]
 
 [[tool.uv.index]]
-name = "njust"
-# Nanjing University of Science and Technology (NJUST) PyPI mirror.
-url = "https://mirrors.njust.edu.cn/pypi/web/simple"
+name = "sustech"
+# Southern University of Science and Technology (SUSTech) PyPI mirror.
+url = "https://mirrors.sustech.edu.cn/pypi/simple"
 default = true
 
 [[tool.uv.index]]
