@@ -30,3 +30,17 @@ GTX 1060 属于 NVIDIA Pascal，Compute Capability 6.1，不支持 BF16。RTX 20
 ## 当前兼容范围声明
 
 此说明提供个人使用的安全默认值与旧显卡安装注意事项，不代表 GTX 1060 6 GB 已完成 IndexTTS 2.5 全流程实机验证。旧 GPU 的具体可用性取决于 PyTorch / CUDA wheel、驱动、模型版本和可用显存。
+
+## Windows 一键启动（已安装环境）
+
+双击仓库根目录之外的 `tools/start_local_windows.bat`（从仓库根目录运行也可）。脚本会检查项目虚拟环境、尝试显示 `nvidia-smi` GPU 信息，然后以 `127.0.0.1` 启动 WebUI。它不自动安装 CUDA/PyTorch，也不会偷偷升级依赖，避免破坏现有可用环境。
+
+首次安装建议先运行：
+
+```powershell
+uv sync --extra webui
+```
+
+注意：当前上游 `pyproject.toml` 固定 PyTorch 2.8 系列并使用 CUDA 12.8 索引。GTX 1060 的 Pascal 支持可能受具体 wheel 构建影响；如果安装后提示 `no kernel image is available`、`unsupported gpu architecture` 或 CUDA 初始化失败，不能仅靠启动脚本解决，需要换用明确包含 Pascal 支持的 PyTorch/CUDA 组合。请先查看 PyTorch 官方历史版本安装矩阵，避免盲目安装最新 CUDA wheel。
+
+本分支目前添加了安全的 localhost 默认值和诊断/说明脚本；尚未把模型内部所有 BF16 运算重写成 GTX 1060 的 FP16 路径，也尚未在 GTX 1060 实机上验证，因此不宣称已实现 1060 全模型兼容。
